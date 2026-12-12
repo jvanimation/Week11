@@ -1,0 +1,3 @@
+/pets/5
+/pets?type=Dog
+/pets?
